@@ -1,0 +1,103 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Создать заявку - Управляечка{% endblock %}
+
+{% block content %}
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="{% url 'home' %}" class="logo-text">УК "Управляечка"</a>
+                </div>
+                
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="{% url 'company' %}"><i class="fas fa-building"></i> О Компании</a></li>
+                        <li><a href="{% url 'paypage' %}"><i class="fas fa-credit-card"></i> Оплата Услуг</a></li>
+                        <li><a href="{% url 'zayavka' %}" class="active"><i class="fas fa-tools"></i> Сделать Заявку</a></li>
+                        <li><a href="{% url 'contacts' %}"><i class="fas fa-address-book"></i> Контакты</a></li>
+                    </ul>
+                    
+                    <div class="auth-buttons">
+                        <button class="btn btn-login"><i class="fas fa-user"></i> Войти</button>
+                        <button class="btn btn-register">Регистрация</button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Создать заявку</h1>
+            <p>Сообщите о проблеме, и мы оперативно её решим</p>
+        </div>
+    </section>
+
+    <section class="page-content">
+        <div class="container">
+            <div class="request-form">
+                <h2>Форма заявки</h2>
+                <form id="requestForm">
+                    <div class="form-group">
+                        <label for="fullname">ФИО:</label>
+                        <input type="text" id="fullname" name="fullname" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Телефон:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Адрес:</label>
+                        <input type="text" id="address" name="address" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="category">Категория проблемы:</label>
+                        <select id="category" name="category" required>
+                            <option value="">Выберите категорию</option>
+                            <option value="water">Водоснабжение</option>
+                            <option value="electricity">Электроснабжение</option>
+                            <option value="heating">Отопление</option>
+                            <option value="trash">Вывоз мусора</option>
+                            <option value="cleaning">Уборка территории</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Описание проблемы:</label>
+                        <textarea id="description" name="description" rows="5" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="photo">Фотография (если есть):</label>
+                        <input type="file" id="photo" name="photo" accept="image/*">
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Отправить заявку</button>
+                </form>
+                
+                <div class="request-info">
+                    <h3>Что происходит после отправки заявки?</h3>
+                    <ol>
+                        <li>Заявка регистрируется в системе</li>
+                        <li>Специалист связывается для уточнения деталей</li>
+                        <li>Назначается время решения проблемы</li>
+                        <li>Вы получаете уведомление о выполнении</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {% include 'footer.html' %}
+{% endblock %}

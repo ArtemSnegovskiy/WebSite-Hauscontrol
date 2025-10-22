@@ -1,0 +1,146 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+    
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="{% url 'home' %}" class="logo-text">УК "Управляечка"</a>
+                </div>
+                
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="{% url 'company' %}"><i class="fas fa-building"></i> О Компании</a></li>
+                        <li><a href="{% url 'paypage' %}"><i class="fas fa-credit-card"></i> Оплата Услуг</a></li>
+                        <li><a href="{% url 'zayavka' %}"><i class="fas fa-tools"></i> Сделать Заявку</a></li>
+                        <li><a href="{% url 'contacts' %}"><i class="fas fa-address-book"></i> Контакты</a></li>
+                    </ul>
+                    
+                    <div class="auth-buttons">
+                        <button class="btn btn-login"><i class="fas fa-user"></i> Войти</button>
+                        <button class="btn btn-register">Регистрация</button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Ваш надёжный партнёр в сфере ЖКХ</h1>
+            <p>Качественное обслуживание, быстрое решение проблем и комфортные условия для жильцов</p>
+        </div>
+    </section>
+
+    
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-faucet"></i>
+                    </div>
+                    <h3>Водоснабжение</h3>
+                    <p>Обеспечение бесперебойной подачи воды и обслуживание систем водоснабжения</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Электроснабжение</h3>
+                    <p>Поддержание работы электрических сетей и быстрое устранение неполадок</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-temperature-high"></i>
+                    </div>
+                    <h3>Отопление</h3>
+                    <p>Обеспечение теплом в холодный период и обслуживание отопительных систем</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-trash-alt"></i>
+                    </div>
+                    <h3>Вывоз мусора</h3>
+                    <p>Регулярный вывоз ТБО и поддержание чистоты на прилегающей территории</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="quick-actions">
+        <div class="container">
+            <h2 class="section-title">Быстрые действия</h2>
+            <div class="actions-grid">
+                <div class="action-card">
+                    <h3>Оплатить услуги онлайн</h3>
+                    <p>Быстрая и безопасная оплата коммунальных услуг без комиссии</p>
+                    <a href="{% url 'paypage' %}" class="btn-action">Оплатить</a>
+                </div>
+                
+                <div class="action-card">
+                    <h3>Подать заявку</h3>
+                    <p>Сообщите о проблеме, и мы быстро её решим</p>
+                    <a href="{% url 'zayavka' %}" class="btn-action">Создать заявку</a>
+                </div>
+                
+                <div class="action-card">
+                    <h3>Личный кабинет</h3>
+                    <p>Войдите в свой аккаунт для управления услугами</p>
+                    <a href="" class="btn-action">Войти</a>
+                </div>
+                
+                <div class="action-card">
+                    <h3>Наши контакты</h3>
+                    <p>Свяжитесь с нами для получения консультации</p>
+                    <a href="{% url 'contacts' %}" class="btn-action">Контакты</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>О компании</h3>
+                    <p>Управляющая компания "Управляечка" оказывает полный спектр услуг по управлению многоквартирными домами с 2010 года.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> г. --ГОРОД--, ул. Рандомная, 15</p>
+                    <p><i class="fas fa-phone"></i> +7 (9999) 12 34 56</p>
+                    <p><i class="fas fa-envelope"></i> info@tvoya_UK.ru</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Часы работы</h3>
+                    <p>Пн-Пт: 8:00 - 19:00</p>
+                    <p>Сб,Вс: выходной</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Мы в соцсетях</h3>
+                    <div class="social-icons">
+                        <a href=""><i class="fab fa-vk"></i></a>
+                        <a href=""><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Управляющая компания "Управляечка". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+{% endblock %}

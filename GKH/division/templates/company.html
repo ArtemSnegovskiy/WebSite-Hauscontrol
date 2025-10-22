@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}О компании - Управляечка{% endblock %}
+
+{% block content %}
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="{% url 'home' %}" class="logo-text">УК "Управляечка"</a>
+                </div>
+                
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="{% url 'company' %}" class="active"><i class="fas fa-building"></i> О Компании</a></li>
+                        <li><a href="{% url 'paypage' %}"><i class="fas fa-credit-card"></i> Оплата Услуг</a></li>
+                        <li><a href="{% url 'zayavka' %}"><i class="fas fa-tools"></i> Сделать Заявку</a></li>
+                        <li><a href="{% url 'contacts' %}"><i class="fas fa-address-book"></i> Контакты</a></li>
+                    </ul>
+                    
+                    <div class="auth-buttons">
+                        <button class="btn btn-login"><i class="fas fa-user"></i> Войти</button>
+                        <button class="btn btn-register">Регистрация</button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>О компании</h1>
+            <p>Узнайте больше о нашей управляющей компании</p>
+        </div>
+    </section>
+
+    <section class="page-content">
+        <div class="container">
+            <div class="about-content">
+                <h2>Наша история</h2>
+                <p>Управляющая компания "Управляечка" была основана в 2010 году с целью предоставления качественных услуг в сфере жилищно-коммунального хозяйства. За годы работы мы зарекомендовали себя как надежный партнер для жильцов многоквартирных домов.</p>
+                
+                <h2>Наша миссия</h2>
+                <p>Обеспечение комфортных и безопасных условий проживания для жильцов, поддержание технической исправности домов и прилегающих территорий, прозрачное ведение деятельности и оперативное решение возникающих проблем.</p>
+                
+                <h2>Наши достижения</h2>
+                <ul>
+                    <li>Более 50 обслуживаемых домов</li>
+                    <li>15 000+ довольных жильцов</li>
+                    <li>99% выполненных заявок в срок</li>
+                    <li>Сертификат качества услуг ЖКХ</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    {% include 'footer.html' %}
+{% endblock %}
